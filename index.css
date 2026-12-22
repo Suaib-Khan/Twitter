@@ -1,0 +1,129 @@
+.parent{
+    display: flex;
+    align-items: center;
+    
+}
+
+.backImg{
+    display: flex;
+    width: 1000px;
+    height: 700px;
+    background-image: url("./back-twitter.png");
+    background-size: cover;
+    background-position: center;
+}
+
+/* @media(max-width: 500px){
+    .backImg{
+        display: none;
+    }
+    .parent{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+} */
+
+.sec{
+    margin-left: 20px;
+}
+button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+    width: 300px;
+    border-radius: 25px;
+    background-color: transparent;
+    border: solid 1px lightgray;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(29, 161, 242);
+}
+
+.checkUp{
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    gap: 10px;
+    font-size: 10px;
+}
+
+
+.loginB{
+    padding-top: 20px;
+    display: grid;
+    grid-template-columns: 1;
+    justify-content: center;
+    
+}
+
+.textforLogin{
+    padding: 10px;
+    height: 25px;
+    width: 300px;
+    border-radius: 5px;
+    border: solid 1px lightgray;
+}
+
+.LoginButton{
+    width: 330px;
+    background-color: rgb(29, 161, 242);
+    color: white;
+    margin-bottom: 15px;
+}
+
+.link{
+    display: flex;
+    justify-content: space-between;
+}
+
+.loginBB{
+    padding-top: 20px;
+    display: grid;
+    grid-template-columns: 1;
+    justify-content: center;
+}
+
+.signupText{
+    width: 350px;
+    height: 25px;
+    padding: 10px;
+    border-radius: 5px;
+    border: solid 1px lightgray;
+}
+
+.para{
+    max-width: 350px;
+    font-size: 13px;
+    text-align: justify;
+}
+
+.DoB{
+    display: flex;
+    justify-content: space-between;
+}
+.signupMon{
+    width: 130px;
+    height: 25px;
+    padding: 10px;
+    border-radius: 5px;
+    border: solid 1px lightgray;
+
+}
+.signupNum{
+    width: 75px;
+    height: 25px;
+    padding: 10px;
+    border-radius: 5px;
+    border: solid 1px lightgray;
+}
+
+.SignupButton{
+    width: 100%;
+    margin-top: 30px;
+    background-color: rgb(29, 161, 242);
+    color: white;
+}
